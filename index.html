@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Bakc-Dev | Marcelo</title>
+</head>
+
+<body>
+
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+        <div class="menu-container">
+
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="menu">
+                <li><a href="#inicio" class="menu-link">Início</a></li>
+                <li><a href="#sobre" class="menu-link">Sobre</a></li>
+                <li><a href="#portifolio" class="menu-link">Portfólio</a></li>
+                <li><a href="#contato" class="menu-link">Contatos</a></li>
+            </ul>
+
+            <h5 class="logo">Dev-Back | Marcelo Jr.</h5>
+        </div>
+    </nav>
+
+
+    <main id="inicio" class="cabecalho">
+        <img src="./img/marcelo.jpg" alt="Foto Marcelo Junior" class="foto-perfil">
+        <h1>Marcelo Júnior</h1>
+        <p class="cabecalho-sub-titulo">Desenvolvedor Back-End</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deserunt excepturi culpa qui rem sunt ipsum.
+                Fugit, adipisci! Sapiente adipisci sed ab nam saepe pariatur. Quas tempora ipsam labore cupiditate
+                sapiente! Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam magnam facilis asperiores
+                quidem magni natus eveniet suscipit veritatis, recusandae nemo, incidunt laudantium quis! Veritatis
+                accusantium dolorum laboriosam saepe quos. Tenetur.
+            </p>
+        </div>
+    </section>
+
+    <section id="portifolio" class="portifolio">
+        <h2 class="portifolio-titulo">Portifolio</h2>
+        <div class="portifolio-caixa">
+
+            <div class="portifolio-cards">
+                <img src="./img/projeto1.png" alt="Projeto 1" class="portifolio-img">
+                <div class="portifolio-caixa-texto">
+                    <h3 class="portifolio-info">Projeto 1</h3>
+                    <p class="portifolio-paragrafos">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint
+                        distinctio at consequatur optio
+                        delectus. Placeat aut consequatur nostrum labore facilis est! Fugiat itaque porro ratione? Esse
+                        hic
+                        nulla sequi nihil! Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+            </div>
+
+            <div class="portifolio-cards">
+                <img src="./img/projeto2.png" alt="Projeto 2" class="portifolio-img">
+                <div class="portifolio-caixa-texto">
+                    <h3 class="portifolio-info">Projeto 2</h3>
+                    <p class="portifolio-paragrafos">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint
+                        distinctio at consequatur optio
+                        delectus. Placeat aut consequatur nostrum labore facilis est! Fugiat itaque porro ratione? Esse
+                        hic
+                        nulla sequi nihil! Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+            </div>
+
+            <div class="portifolio-cards">
+                <img src="./img/projeto3.png" alt="Projeto 3" class="portifolio-img">
+                <div class="portifolio-caixa-texto">
+                    <h3 class="portifolio-info">Projeto 3</h3>
+                    <p class="portifolio-paragrafos">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint
+                        distinctio at consequatur optio
+                        delectus. Placeat aut consequatur nostrum labore facilis est! Fugiat itaque porro ratione? Esse
+                        hic
+                        nulla sequi nihil! Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+            </div>
+
+            <div class="portifolio-cards">
+                <img src="./img/projeto4.png" alt="Projeto 4" class="portifolio-img">
+                <div class="portifolio-caixa-texto">
+                    <h3 class="portifolio-info">Projeto 4</h3>
+                    <p class="portifolio-paragrafos">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint
+                        distinctio at consequatur optio
+                        delectus. Placeat aut consequatur nostrum labore facilis est! Fugiat itaque porro ratione? Esse
+                        hic
+                        nulla sequi nihil! Lorem ipsum dolor sit amet consectetur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contatos">
+        <h2 class="contatos-titulos">Entre em contato</h2>
+        <form class="contatos-formulario" id="formulario" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome">
+            </div>
+
+            <div class="grupo-form">
+                <textarea placeholder="Digite sua Mensagem!" class="campo-form" id="mensagem" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">
+                Enviar WhatsApp
+            </button>
+        </form>
+    </section>
+
+    <footer class="rodape">
+        <div class="rodape-container">
+
+            <div class="rodape-texto">
+                <p>&copy; 2025 Marcelo Júnior.</p>
+            </div>
+
+            <div class="rodape-icons">
+                <a href="https://www.linkedin.com/in/marcelo-junior-analista/" aria-label="LinkedIn"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/MarceloCjrr/" aria-label="Twitter"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/juniorr_cjr/" aria-label="Instagram"><i
+                        class="fab fa-instagram"></i></a>
+            </div>
+
+        </div>
+    </footer>
+
+    <script>
+        function enviarWhats(event) {
+            event.preventDefault()
+
+            const nome = document.getElementById('nome').value;
+            const mensagem = document.getElementById('mensagem').value;
+            const telefone = '5519995835377'
+
+            const texto = `Olá, me chamo ${nome}, ${mensagem}`
+            const msgFormatada = encodeURIComponent(texto)
+            const url = `https://wa.me/${telefone}?text=${msgFormatada}`
+
+            window.open(url, '_blank')
+        }
+
+        const menuToggle = document.querySelector('.menu-toggle');
+        const menu = document.querySelector('.menu');
+
+        menuToggle.addEventListener('click', () => {
+            menu.classList.toggle('show');
+            menuToggle.classList.toggle('active');
+        });
+
+    </script>
+
+</body>
+
+</html>
